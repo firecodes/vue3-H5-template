@@ -123,7 +123,7 @@ export const demoRoutes: RouteRecordRaw[] = [
   },
   {
     path: "/no-permission-page",
-    component: () => {},
+    component: () => { },
     name: "NoPermissionPage",
     meta: {
       title: "因无权限而进不去的页面",
@@ -150,6 +150,20 @@ export const demoRoutes: RouteRecordRaw[] = [
     name: "I18n",
     meta: {
       title: "国际化 / i18n",
+      layout: {
+        navBar: {
+          showNavBar: true,
+          showLeftArrow: true
+        }
+      }
+    }
+  },
+  {
+    path: "/layout",
+    component: () => import("@/pages/demo/layout.vue"),
+    name: "layout",
+    meta: {
+      title: "布局(flex) / layout",
       layout: {
         navBar: {
           showNavBar: true,

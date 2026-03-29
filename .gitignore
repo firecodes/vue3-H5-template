@@ -4,6 +4,11 @@ node_modules
 .eslintcache
 vite.config.*.timestamp*
 
+
+
+project_rules
+project-task
+
 # MacOS
 .DS_Store
 
